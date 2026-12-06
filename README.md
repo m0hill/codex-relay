@@ -25,7 +25,7 @@ laptop Codex ──(push job)──▶ codex-relay Worker ◀──(Pi extension
    export CODEX_RELAY_KEY=...   # the read key, never the push key
    ```
 
-2. Install the extension: `pi install <path or git URL of this repo>`.
+2. Install the extension: `pi install git:github.com/m0hill/codex-relay` (private repo, so the machine needs GitHub access).
 3. In Pi, run `/login` and pick **OpenAI Codex (via codex-relay)**.
 
 ## When it stops working
