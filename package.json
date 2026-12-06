@@ -1,12 +1,32 @@
 {
   "name": "codex-relay",
   "private": true,
-  "description": "Pi gets its OpenAI Codex login from the codex-relay server",
-  "keywords": ["pi-package"],
+  "description": "Pi extensions: share one Codex login across machines, plus keyless web search",
+  "keywords": [
+    "pi-package"
+  ],
   "pi": {
-    "extensions": ["./pi-extension/index.ts"]
+    "extensions": [
+      "./pi-extension/index.ts",
+      "./web-extension/index.ts"
+    ]
   },
   "peerDependencies": {
-    "@earendil-works/pi-coding-agent": "*"
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*",
+    "typebox": "*"
+  },
+  "dependencies": {
+    "html-to-text": "9.0.5",
+    "linkedom": "0.18.12",
+    "turndown": "7.2.0",
+    "turndown-plugin-gfm": "1.0.2"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "nub",
+      "version": "^0.4.13",
+      "onFail": "warn"
+    }
   }
 }

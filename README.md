@@ -19,6 +19,9 @@ main machine Codex ──(push job)──▶ Cloudflare Worker ◀──(Pi exte
 - `pi-extension/`: replaces Pi's `openai-codex` login. When Pi's login is about
   to expire, Pi fetches the latest one from the Worker instead of renewing with
   OpenAI.
+- `web-extension/`: gives Pi `web_search`, `code_search` and `fetch_url` tools.
+  Search goes through [Exa's hosted MCP server](https://exa.ai/mcp), which works
+  without an API key at a free rate limit. Installing the package adds it too.
 
 Use it only for your own account on your own machines.
 
