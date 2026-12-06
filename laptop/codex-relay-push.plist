@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>codex-relay-push</string>
+
+  <!-- Runs codex-relay-push when Codex's login file changes, and every 30 minutes. -->
+  <key>ProgramArguments</key>
+  <array>
+    <string>/usr/bin/python3</string>
+    <string>__REPO__/laptop/codex-relay-push</string>
+  </array>
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>CODEX_RELAY_URL</key>
+    <string>__URL__</string>
+    <key>CODEX_RELAY_PUSH_KEY</key>
+    <string>__PUSH_KEY__</string>
+  </dict>
+  <key>WatchPaths</key>
+  <array>
+    <string>__HOME__/.codex/auth.json</string>
+  </array>
+  <key>StartInterval</key>
+  <integer>1800</integer>
+  <key>RunAtLoad</key>
+  <true/>
+  <key>StandardErrorPath</key>
+  <string>__HOME__/Library/Logs/codex-relay-push.log</string>
+  <key>ProcessType</key>
+  <string>Background</string>
+</dict>
+</plist>
