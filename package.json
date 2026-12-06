@@ -1,0 +1,12 @@
+{
+  "name": "codex-relay",
+  "private": true,
+  "description": "Pi gets its OpenAI Codex login from the codex-relay server",
+  "keywords": ["pi-package"],
+  "pi": {
+    "extensions": ["./pi-extension/index.ts"]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  }
+}
