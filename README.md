@@ -67,6 +67,16 @@ On Linux, run `laptop/codex-relay-push` from cron or a systemd timer with
    ```
 
 2. Install the extension: `pi install git:github.com/m0hill/codex-relay`
+   (needs git). Without git, download the single file into Pi's extensions folder instead:
+
+   ```sh
+   curl -fsSLo ~/.pi/agent/extensions/codex-relay.ts --create-dirs https://raw.githubusercontent.com/m0hill/codex-relay/main/pi-extension/index.ts
+   ```
+
+   ```powershell
+   New-Item -ItemType Directory -Force "$HOME\.pi\agent\extensions" | Out-Null
+   Invoke-WebRequest https://raw.githubusercontent.com/m0hill/codex-relay/main/pi-extension/index.ts -OutFile "$HOME\.pi\agent\extensions\codex-relay.ts"
+   ```
 3. In Pi, run `/login` and pick **OpenAI Codex (via codex-relay)**.
 
 ## When it stops working
